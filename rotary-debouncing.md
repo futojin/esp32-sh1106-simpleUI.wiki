@@ -5,6 +5,7 @@ Rotary encoders are notoriously difficult to debounce. The simplest way to detec
 Try wiggle the encoder and see what happens.
 
 ## A Better Way
+Goes without saying, this debouncing logic can only be achieved by attaching an interrupt to both A and B pin.
 
 ![alt text](<assets/Rotary states.png>)
 
